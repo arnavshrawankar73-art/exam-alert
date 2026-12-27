@@ -272,7 +272,12 @@ def strip_comments_and_extract(html: str, base_url: str) -> dict[str, Any]:
     for tag in soup(["script", "style", "noscript"]):
         tag.decompose()
 
+    # Separate block elements (menus, table rows, headings, paragraphs) so adjacent
+    # links like "2022 Session-2" never bleed into a "2027 Session-1" notice.
+    for block in soup.find_all(["li", "tr", "p", "div", "h1", "h2", "h3", "h4", "h5", "h6", "br", "button"]):
+        block.insert_after(" | ")
     visible_text = " ".join(soup.get_text(" ", strip=True).split())
+    visible_text = re.sub(r"(?:\s*\|\s*){2,}", " | ", visible_text).strip(" |")
     links: list[dict[str, str]] = []
     for a in soup.find_all("a"):
         raw_href = (a.get("href") or "").strip()
@@ -327,7 +332,14 @@ def extract_pdf_text(pdf_bytes: bytes, max_pages: int = 4) -> str:
 
 
 def fetch_url_static(url: str, timeout: int = 25) -> tuple[int, str, str]:
-    resp = requests.get(url, headers=HEADERS, timeout=timeout, allow_redirects=True)
+    try:
+        resp = requests.get(url, headers=HEADERS, timeout=timeout, allow_redirects=True)
+    except requests.exceptions.SSLError:
+        # Some Indian university servers (e.g. BITS Pilani) omit an intermediate TLS cert on Linux runners.
+        import urllib3
+        urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+        print(f"[WARN] TLS verification failed for {url}; retrying without verify.")
+        resp = requests.get(url, headers=HEADERS, timeout=timeout, allow_redirects=True, verify=False)
     return resp.status_code, resp.url, resp.text
 
 
@@ -848,10 +860,18 @@ def format_exam_alert(
 
 
 def send_telegram(message: str, token: str | None = None, chat_id: str | None = None) -> bool:
-    token = token or os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
-    chat_id = chat_id or os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    token = (token if token is not None else os.environ.get("TELEGRAM_BOT_TOKEN", "")).strip()
+    chat_id = (chat_id if chat_id is not None else os.environ.get("TELEGRAM_CHAT_ID", "")).strip()
     if not token or not chat_id:
-        print("[WARN] Telegram secrets not set; skipping send:\n" + message)
+        missing = []
+        if not token:
+            missing.append("TELEGRAM_BOT_TOKEN")
+        if not chat_id:
+            missing.append("TELEGRAM_CHAT_ID")
+        print(f"[WARN] Missing GitHub Secret(s): {', '.join(missing)}. Skipping Telegram send.")
+        return False
+    if token.lower().startswith("bot"):
+        print("[ERROR] TELEGRAM_BOT_TOKEN should NOT start with 'bot'. Remove the leading 'bot' in GitHub Secrets.")
         return False
     url = f"https://api.telegram.org/bot{token}/sendMessage"
     try:
@@ -865,8 +885,9 @@ def send_telegram(message: str, token: str | None = None, chat_id: str | None = 
             timeout=15,
         )
         if resp.status_code == 200:
+            print("[OK] Telegram message sent.")
             return True
-        print(f"[ERROR] Telegram API returned {resp.status_code}: {resp.text[:200]}")
+        print(f"[ERROR] Telegram API returned {resp.status_code}: {resp.text[:240]}")
         return False
     except requests.RequestException as exc:
         print(f"[ERROR] Telegram send failed: {exc}")
@@ -1024,16 +1045,17 @@ def process_exam(
         and analysis["status"] == "Not announced"
         and prev_fp
         and prev_fp != fp
-        and matches_exam_filters(combined_parsed["text"], exam)
-        and any(w in combined_parsed["text"].lower() for w in ("registration", "apply now", "apply online", "application form"))
+        and find_relevant_sentences(combined_parsed["text"], exam, str(exam["year"]))
+        and any(
+            w in " ".join(find_relevant_sentences(combined_parsed["text"], exam, str(exam["year"]))).lower()
+            for w in ("registration", "apply now", "apply online", "application form")
+        )
     ):
-        # Only flag when the page actually changed since the last check and looks ambiguous
-        if str(exam["year"]) in combined_parsed["text"]:
-            analysis["manual_check"] = True
-            analysis["manual_reason"] = (
-                "Official page changed and mentions registration/application near this exam, "
-                "but year + apply link could not be confirmed automatically."
-            )
+        analysis["manual_check"] = True
+        analysis["manual_reason"] = (
+            "Official page changed and mentions registration/application near this exam and year, "
+            "but an active apply link could not be confirmed automatically."
+        )
     if analysis["manual_check"]:
         man_key = f"{exam_id}:manual:{fp}"
         msg = format_exam_alert(

@@ -171,6 +171,30 @@ class ExamAlertTests(unittest.TestCase):
         res = checker.analyze_generic_html(parsed, rbu_exam)
         self.assertEqual(res["status"], "Open")
 
+    def test_jee_main_navbar_2022_session2_does_not_match_2027(self):
+        jee_exam = {
+            "id": "jee_main_2027_s2",
+            "name": "JEE Main 2027 Session 2",
+            "year": 2027,
+            "parser": "generic",
+            "primary_url": "https://jeemain.nta.nic.in/",
+            "include_keywords": ["session 2", "session-2", "session ii", "session-ii"],
+            "exclude_if_only_keywords": ["session 1", "session-1", "session i", "session-i"],
+            "apply_url_hints": ["examinationservices.nic.in", "online-application-form", "apply", "register"],
+        }
+        html = """
+        <html><body>
+          <ul>
+            <li><a href="https://jeemain.nta.nic.in/old-2022">Score Card of JEE(Main) 2022 Session-2 Paper 1</a></li>
+            <li><a href="https://jeemain.nta.nic.in/s1-2027">Online Application Form for JEE (Main) 2027 Session 1</a></li>
+          </ul>
+        </body></html>
+        """
+        parsed = checker.strip_comments_and_extract(html, jee_exam["primary_url"])
+        res = checker.analyze_generic_html(parsed, jee_exam)
+        self.assertEqual(res["status"], "Not announced")
+        self.assertFalse(res["manual_check"])
+
     def test_scaler_nset_round_detection(self):
         intake = {
             "header": "January Intake",
