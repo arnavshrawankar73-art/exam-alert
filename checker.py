@@ -414,7 +414,14 @@ def is_active_apply_link(link: dict[str, str], exam: dict[str, Any]) -> bool:
 
 def find_relevant_sentences(text: str, exam: dict[str, Any], year_str: str) -> list[str]:
     """Split text into short chunks/clauses and keep matching exam+year chunks plus nearby fee/date context."""
-    chunks = [c.strip() for c in re.split(r"(?<=[.!?])\s+|\s*\|\s*|\s*•\s*", text) if c.strip() and len(c.strip()) >= 8]
+    chunks = [
+        c.strip()
+        for c in re.split(
+            r"(?<!Rs\.)(?<!rs\.)(?<!Dr\.)(?<!Mr\.)(?<!No\.)(?<!Ph\.D\.)(?<!M\.Sc\.)(?<!B\.E\.)(?<=[.!?])\s+|\s*\|\s*|\s*•\s*",
+            text,
+        )
+        if c.strip() and len(c.strip()) >= 8
+    ]
     exclude_kws = [k.lower() for k in exam.get("exclude_keywords", [])]
     exclude_if_only = [k.lower() for k in exam.get("exclude_if_only_keywords", [])]
     must_have_any = [k.lower() for k in exam.get("require_any_if_group_mentioned", [])]
@@ -425,9 +432,9 @@ def find_relevant_sentences(text: str, exam: dict[str, Any], year_str: str) -> l
             if i not in seen:
                 selected.append(i)
                 seen.add(i)
-            # Keep up to 2 following sentences for fee/deadline details (e.g. "Fee: Rs. 1,500. Last date is ..."),
+            # Keep up to 3 following sentences for fee/deadline details (e.g. "Fee: Rs. 1,500. Last date is ..."),
             # stopping if a sentence enters an excluded exam/group context.
-            for j in range(i + 1, min(len(chunks), i + 3)):
+            for j in range(i + 1, min(len(chunks), i + 4)):
                 nxt_low = chunks[j].lower()
                 if any(b in nxt_low for b in exclude_kws):
                     break
