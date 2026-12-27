@@ -1,0 +1,81 @@
+{
+  "updated_at_iso": null,
+  "updated_at_ist": "Not checked yet",
+  "exams": [
+    {
+      "id": "bitsat_2027",
+      "name": "BITSAT 2027",
+      "status": "Not announced",
+      "official_url": "https://admissions.bits-pilani.ac.in/",
+      "apply_url": null,
+      "dates_text": "Not announced",
+      "deadline_iso": null,
+      "deadline_label": null,
+      "fee": "Not announced",
+      "events": [],
+      "manual_check": false,
+      "manual_reason": null,
+      "last_checked_ist": "Not checked yet"
+    },
+    {
+      "id": "jee_main_2027_s2",
+      "name": "JEE Main 2027 Session 2",
+      "status": "Not announced",
+      "official_url": "https://jeemain.nta.nic.in/",
+      "apply_url": null,
+      "dates_text": "Not announced",
+      "deadline_iso": null,
+      "deadline_label": null,
+      "fee": "Not announced",
+      "events": [],
+      "manual_check": false,
+      "manual_reason": null,
+      "last_checked_ist": "Not checked yet"
+    },
+    {
+      "id": "mht_cet_2027_pcm",
+      "name": "MHT CET 2027 PCM (Both Attempts)",
+      "status": "Not announced",
+      "official_url": "https://cetcell.mahacet.org/",
+      "apply_url": null,
+      "dates_text": "Not announced",
+      "deadline_iso": null,
+      "deadline_label": null,
+      "fee": "Not announced",
+      "events": [],
+      "manual_check": false,
+      "manual_reason": null,
+      "last_checked_ist": "Not checked yet"
+    },
+    {
+      "id": "rubee_2027",
+      "name": "RUBEE 2027 (Ramdeobaba University, Nagpur)",
+      "status": "Not announced",
+      "official_url": "https://rbunagpur.in/",
+      "apply_url": null,
+      "dates_text": "Not announced",
+      "deadline_iso": null,
+      "deadline_label": null,
+      "fee": "Not announced",
+      "events": [],
+      "manual_check": false,
+      "manual_reason": null,
+      "last_checked_ist": "Not checked yet"
+    },
+    {
+      "id": "scaler_nset_2027",
+      "name": "Scaler SST NSET (2027 Batch - All Rounds)",
+      "status": "Not announced",
+      "official_url": "https://www.scaler.com/school-of-technology/admission/",
+      "apply_url": null,
+      "dates_text": "Not announced",
+      "deadline_iso": null,
+      "deadline_label": null,
+      "fee": "Not announced",
+      "events": [],
+      "manual_check": false,
+      "manual_reason": null,
+      "last_checked_ist": "Not checked yet"
+    }
+  ]
+}

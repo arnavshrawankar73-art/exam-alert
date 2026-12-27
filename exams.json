@@ -1,0 +1,91 @@
+[
+  {
+    "id": "bitsat_2027",
+    "name": "BITSAT 2027",
+    "year": 2027,
+    "parser": "bitsat",
+    "primary_url": "https://admissions.bits-pilani.ac.in/",
+    "urls": [
+      "https://admissions.bits-pilani.ac.in/",
+      "https://admissions.bits-pilani.ac.in/FD/FD.html"
+    ],
+    "include_keywords": ["bitsat"],
+    "exclude_keywords": ["baat-2027", "bitshd-2027", "phd-2026", "isa-2026", "higher degree", "mba in business analytics"],
+    "apply_url_hints": ["bitspilaniedu.com", "digialm.com", "apply"],
+    "pdf_enabled": true,
+    "js_fallback": true,
+    "notes": "Old bitsadmission.com redirects to admissions.bits-pilani.ac.in. Tracks First Degree (B.E., M.Sc., B.Pharm.) BITSAT only."
+  },
+  {
+    "id": "jee_main_2027_s2",
+    "name": "JEE Main 2027 Session 2",
+    "year": 2027,
+    "parser": "generic",
+    "primary_url": "https://jeemain.nta.nic.in/",
+    "urls": [
+      "https://jeemain.nta.nic.in/"
+    ],
+    "include_keywords": ["session 2", "session-2", "session ii", "session-ii"],
+    "exclude_keywords": [],
+    "exclude_if_only_keywords": ["session 1", "session-1", "session i", "session-i"],
+    "apply_url_hints": ["examinationservices.nic.in", "online-application-form", "apply", "register"],
+    "pdf_enabled": true,
+    "js_fallback": true,
+    "notes": "Filters specifically for Session 2 notices and ignores Session 1-only updates."
+  },
+  {
+    "id": "mht_cet_2027_pcm",
+    "name": "MHT CET 2027 PCM (Both Attempts)",
+    "year": 2027,
+    "parser": "generic",
+    "primary_url": "https://cetcell.mahacet.org/",
+    "urls": [
+      "https://cetcell.mahacet.org/"
+    ],
+    "include_keywords": ["mht-cet", "mht cet", "mah-mht-cet", "maha-cet"],
+    "exclude_keywords": [],
+    "exclude_if_only_keywords": ["pcb"],
+    "require_any_if_group_mentioned": ["pcm"],
+    "apply_url_hints": ["mahacet.org", "apply", "register", "candidate", "portal"],
+    "pdf_enabled": true,
+    "js_fallback": true,
+    "notes": "Tracks PCM group only (both attempts); skips PCB-only notices."
+  },
+  {
+    "id": "rubee_2027",
+    "name": "RUBEE 2027 (Ramdeobaba University, Nagpur)",
+    "year": 2027,
+    "parser": "generic",
+    "primary_url": "https://rbunagpur.in/",
+    "urls": [
+      "https://rbunagpur.in/"
+    ],
+    "optional_probe_urls": [
+      "https://admissions.rbunagpur.in/"
+    ],
+    "include_keywords": ["rubee", "ramdeobaba", "admission", "undergraduate", "b.tech", "btech"],
+    "exclude_keywords": ["rupee"],
+    "exclude_if_only_keywords": ["ph.d", "m.tech"],
+    "require_any_if_group_mentioned": ["rubee", "b.tech", "btech", "undergraduate"],
+    "apply_url_hints": ["admissions.rbunagpur.in", "apply", "register"],
+    "pdf_enabled": true,
+    "js_fallback": true,
+    "notes": "Also probes admissions.rbunagpur.in (currently 404 until 2027 portal opens). A 404 on the optional portal is treated as not open yet."
+  },
+  {
+    "id": "scaler_nset_2027",
+    "name": "Scaler SST NSET (2027 Batch - All Rounds)",
+    "year": 2027,
+    "parser": "scaler_nset",
+    "primary_url": "https://www.scaler.com/school-of-technology/admission/",
+    "urls": [
+      "https://www.scaler.com/school-of-technology/admission/"
+    ],
+    "include_keywords": ["nset", "intake", "round"],
+    "exclude_keywords": [],
+    "apply_url_hints": ["apply", "register", "school-of-technology"],
+    "pdf_enabled": false,
+    "js_fallback": true,
+    "notes": "Reads the structured data-next-intake-details JSON on the official admission page so every new 2027 round triggers one alert."
+  }
+]
