@@ -1,6 +1,6 @@
 {
-  "updated_at_iso": null,
-  "updated_at_ist": "Not checked yet",
+  "updated_at_iso": "2026-12-27T17:43:48.602737+00:00",
+  "updated_at_ist": "27 Dec 2026, 11:13 PM IST",
   "exams": [
     {
       "id": "bitsat_2027",
@@ -13,39 +13,48 @@
       "deadline_label": null,
       "fee": "Not announced",
       "events": [],
-      "manual_check": false,
-      "manual_reason": null,
-      "last_checked_ist": "Not checked yet"
+      "manual_check": true,
+      "manual_reason": "Site failed 1x in a row: https://admissions.bits-pilani.ac.in/: HTTPSConnectionPool(host='admissions.bits-pilani.ac.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify",
+      "last_checked_iso": "2026-12-27T17:43:48.602737+00:00",
+      "last_checked_ist": "27 Dec 2026, 11:13 PM IST",
+      "consecutive_failures": 1,
+      "notes": "Old bitsadmission.com redirects to admissions.bits-pilani.ac.in. Tracks First Degree (B.E., M.Sc., B.Pharm.) BITSAT only."
     },
     {
       "id": "jee_main_2027_s2",
       "name": "JEE Main 2027 Session 2",
-      "status": "Not announced",
+      "status": "Announced",
       "official_url": "https://jeemain.nta.nic.in/",
       "apply_url": null,
-      "dates_text": "Not announced",
+      "dates_text": "/B.Planning)] e-Services 2023 e-Services 2022 Score Card of JEE(Main) 2022 Session-1 Paper 1 Score Card of JEE(Main) 2022 Session-2 Paper 1 ",
       "deadline_iso": null,
       "deadline_label": null,
       "fee": "Not announced",
       "events": [],
-      "manual_check": false,
-      "manual_reason": null,
-      "last_checked_ist": "Not checked yet"
+      "manual_check": true,
+      "manual_reason": "Page says registration/application is open for 2027, but no active apply link or PDF notice was found.",
+      "last_checked_iso": "2026-12-27T17:43:48.602737+00:00",
+      "last_checked_ist": "27 Dec 2026, 11:13 PM IST",
+      "consecutive_failures": 0,
+      "notes": "Filters specifically for Session 2 notices and ignores Session 1-only updates."
     },
     {
       "id": "mht_cet_2027_pcm",
       "name": "MHT CET 2027 PCM (Both Attempts)",
-      "status": "Not announced",
+      "status": "Announced",
       "official_url": "https://cetcell.mahacet.org/",
       "apply_url": null,
-      "dates_text": "Not announced",
+      "dates_text": "शैक्षणिक वर्ष २०२७-२८ करिता प्रवेश परीक्षांबाबत प्रसिद्धीपत्रक",
       "deadline_iso": null,
       "deadline_label": null,
       "fee": "Not announced",
       "events": [],
       "manual_check": false,
       "manual_reason": null,
-      "last_checked_ist": "Not checked yet"
+      "last_checked_iso": "2026-12-27T17:43:48.602737+00:00",
+      "last_checked_ist": "27 Dec 2026, 11:13 PM IST",
+      "consecutive_failures": 0,
+      "notes": "Tracks PCM group only (both attempts); skips PCB-only notices."
     },
     {
       "id": "rubee_2027",
@@ -60,22 +69,34 @@
       "events": [],
       "manual_check": false,
       "manual_reason": null,
-      "last_checked_ist": "Not checked yet"
+      "last_checked_iso": "2026-12-27T17:43:48.602737+00:00",
+      "last_checked_ist": "27 Dec 2026, 11:13 PM IST",
+      "consecutive_failures": 0,
+      "notes": "Also probes admissions.rbunagpur.in (currently 404 until 2027 portal opens). A 404 on the optional portal is treated as not open yet."
     },
     {
       "id": "scaler_nset_2027",
       "name": "Scaler SST NSET (2027 Batch - All Rounds)",
-      "status": "Not announced",
+      "status": "Open",
       "official_url": "https://www.scaler.com/school-of-technology/admission/",
-      "apply_url": null,
-      "dates_text": "Not announced",
-      "deadline_iso": null,
-      "deadline_label": null,
-      "fee": "Not announced",
-      "events": [],
+      "apply_url": "https://www.scaler.com/school-of-technology/admission/",
+      "dates_text": "Round: January Intake | Opens: 20th August 2026, 12:01 AM | Last date: 9th January 2027, 11:59 PM | NSET date: 10th January 2027 | Result: 12th January 2027 | Interviews: 13th January 2027 onwards | Offer: 2027-01-16",
+      "deadline_iso": "2027-01-09",
+      "deadline_label": "January Intake deadline (9th January 2027, 11:59 PM)",
+      "fee": "₹1000",
+      "events": [
+        {
+          "type": "new_round_1327445",
+          "label": "January Intake (NSET) is OPEN",
+          "url": "https://www.scaler.com/school-of-technology/admission/"
+        }
+      ],
       "manual_check": false,
       "manual_reason": null,
-      "last_checked_ist": "Not checked yet"
+      "last_checked_iso": "2026-12-27T17:43:48.602737+00:00",
+      "last_checked_ist": "27 Dec 2026, 11:13 PM IST",
+      "consecutive_failures": 0,
+      "notes": "Reads the structured data-next-intake-details JSON on the official admission page so every new 2027 round triggers one alert."
     }
   ]
 }

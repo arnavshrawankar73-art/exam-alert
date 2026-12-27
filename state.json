@@ -1,5 +1,73 @@
 {
   "sent_alerts": [],
   "last_heartbeat_iso": null,
-  "exams": {}
+  "exams": {
+    "bitsat_2027": {
+      "consecutive_failures": 1,
+      "last_error": "https://admissions.bits-pilani.ac.in/: HTTPSConnectionPool(host='admissions.bits-pilani.ac.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify",
+      "last_checked_iso": "2026-12-27T17:43:48.602737+00:00"
+    },
+    "jee_main_2027_s2": {
+      "consecutive_failures": 0,
+      "last_error": null,
+      "status": "Announced",
+      "apply_url": null,
+      "dates_text": "/B.Planning)] e-Services 2023 e-Services 2022 Score Card of JEE(Main) 2022 Session-1 Paper 1 Score Card of JEE(Main) 2022 Session-2 Paper 1 ",
+      "deadline_iso": null,
+      "deadline_label": null,
+      "fee": "Not announced",
+      "events": [],
+      "fingerprint": "e497916aff93d248",
+      "prev_fingerprint": null,
+      "last_checked_iso": "2026-12-27T17:43:48.602737+00:00"
+    },
+    "mht_cet_2027_pcm": {
+      "consecutive_failures": 0,
+      "last_error": null,
+      "status": "Announced",
+      "apply_url": null,
+      "dates_text": "शैक्षणिक वर्ष २०२७-२८ करिता प्रवेश परीक्षांबाबत प्रसिद्धीपत्रक",
+      "deadline_iso": null,
+      "deadline_label": null,
+      "fee": "Not announced",
+      "events": [],
+      "fingerprint": "1da30496c4bea1ef",
+      "prev_fingerprint": null,
+      "last_checked_iso": "2026-12-27T17:43:48.602737+00:00"
+    },
+    "rubee_2027": {
+      "consecutive_failures": 0,
+      "last_error": null,
+      "status": "Not announced",
+      "apply_url": null,
+      "dates_text": "Not announced",
+      "deadline_iso": null,
+      "deadline_label": null,
+      "fee": "Not announced",
+      "events": [],
+      "fingerprint": "3cfdc07bbb0c988c",
+      "prev_fingerprint": null,
+      "last_checked_iso": "2026-12-27T17:43:48.602737+00:00"
+    },
+    "scaler_nset_2027": {
+      "consecutive_failures": 0,
+      "last_error": null,
+      "status": "Open",
+      "apply_url": "https://www.scaler.com/school-of-technology/admission/",
+      "dates_text": "Round: January Intake | Opens: 20th August 2026, 12:01 AM | Last date: 9th January 2027, 11:59 PM | NSET date: 10th January 2027 | Result: 12th January 2027 | Interviews: 13th January 2027 onwards | Offer: 2027-01-16",
+      "deadline_iso": "2027-01-09",
+      "deadline_label": "January Intake deadline (9th January 2027, 11:59 PM)",
+      "fee": "₹1000",
+      "events": [
+        {
+          "type": "new_round_1327445",
+          "label": "January Intake (NSET) is OPEN",
+          "url": "https://www.scaler.com/school-of-technology/admission/"
+        }
+      ],
+      "fingerprint": "3f222557566c94c4",
+      "prev_fingerprint": null,
+      "last_checked_iso": "2026-12-27T17:43:48.602737+00:00"
+    }
+  }
 }
