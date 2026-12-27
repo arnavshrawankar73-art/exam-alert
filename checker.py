@@ -413,17 +413,35 @@ def is_active_apply_link(link: dict[str, str], exam: dict[str, Any]) -> bool:
 
 
 def find_relevant_sentences(text: str, exam: dict[str, Any], year_str: str) -> list[str]:
-    """Split text into short chunks/clauses and keep ones mentioning year + exam filter."""
-    # Split on sentence-ish boundaries so unrelated notices on the same page don't mix
-    chunks = re.split(r"(?<=[.!?])\s+|\s*\|\s*|\s*•\s*", text)
-    hits = []
-    for ch in chunks:
-        cleaned = ch.strip()
-        if not cleaned or len(cleaned) < 8:
-            continue
+    """Split text into short chunks/clauses and keep matching exam+year chunks plus nearby fee/date context."""
+    chunks = [c.strip() for c in re.split(r"(?<=[.!?])\s+|\s*\|\s*|\s*•\s*", text) if c.strip() and len(c.strip()) >= 8]
+    exclude_kws = [k.lower() for k in exam.get("exclude_keywords", [])]
+    exclude_if_only = [k.lower() for k in exam.get("exclude_if_only_keywords", [])]
+    must_have_any = [k.lower() for k in exam.get("require_any_if_group_mentioned", [])]
+    selected: list[int] = []
+    seen: set[int] = set()
+    for i, cleaned in enumerate(chunks):
         if year_str in cleaned and matches_exam_filters(cleaned, exam):
-            hits.append(cleaned)
-    return hits
+            if i not in seen:
+                selected.append(i)
+                seen.add(i)
+            # Keep up to 2 following sentences for fee/deadline details (e.g. "Fee: Rs. 1,500. Last date is ..."),
+            # stopping if a sentence enters an excluded exam/group context.
+            for j in range(i + 1, min(len(chunks), i + 3)):
+                nxt_low = chunks[j].lower()
+                if any(b in nxt_low for b in exclude_kws):
+                    break
+                if exclude_if_only and any(b in nxt_low for b in exclude_if_only) and (
+                    not must_have_any or not any(m in nxt_low for m in must_have_any)
+                ):
+                    break
+                if j not in seen and any(
+                    w in nxt_low
+                    for w in ("fee", "rs.", "₹", "inr", "last date", "deadline", "apply", "closes", "end date", "admit", "correction", "result")
+                ):
+                    selected.append(j)
+                    seen.add(j)
+    return [chunks[idx] for idx in selected]
 
 
 def analyze_bitsat_html(parsed: dict[str, Any], exam: dict[str, Any]) -> dict[str, Any]:
