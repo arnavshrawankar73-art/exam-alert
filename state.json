@@ -7,7 +7,7 @@
     "bitsat_2027": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_checked_iso": "2026-12-27T21:49:53.814125+00:00",
+      "last_checked_iso": "2026-12-28T04:24:13.879606+00:00",
       "status": "Announced",
       "apply_url": null,
       "dates_text": "BITSAT-2027 Application form will be live by 28-DEC-2026 (tentative). | BITSAT-2027 Application | The application process for BITSAT-2027 begins.",
@@ -28,9 +28,9 @@
       "deadline_label": null,
       "fee": "Not announced",
       "events": [],
-      "fingerprint": "4a8d374ab125ac1e",
-      "prev_fingerprint": "be926694ed317f66",
-      "last_checked_iso": "2026-12-27T21:49:53.814125+00:00"
+      "fingerprint": "be926694ed317f66",
+      "prev_fingerprint": "4a8d374ab125ac1e",
+      "last_checked_iso": "2026-12-28T04:24:13.879606+00:00"
     },
     "mht_cet_2027_pcm": {
       "consecutive_failures": 0,
@@ -44,7 +44,7 @@
       "events": [],
       "fingerprint": "f41b01062b141906",
       "prev_fingerprint": "f41b01062b141906",
-      "last_checked_iso": "2026-12-27T21:49:53.814125+00:00"
+      "last_checked_iso": "2026-12-28T04:24:13.879606+00:00"
     },
     "rubee_2027": {
       "consecutive_failures": 0,
@@ -58,7 +58,7 @@
       "events": [],
       "fingerprint": "6be3cb15e2b93e00",
       "prev_fingerprint": "6be3cb15e2b93e00",
-      "last_checked_iso": "2026-12-27T21:49:53.814125+00:00"
+      "last_checked_iso": "2026-12-28T04:24:13.879606+00:00"
     },
     "scaler_nset_2027": {
       "consecutive_failures": 0,
@@ -78,7 +78,7 @@
       ],
       "fingerprint": "e6ef68f6c7213c95",
       "prev_fingerprint": "e6ef68f6c7213c95",
-      "last_checked_iso": "2026-12-27T21:49:53.814125+00:00"
+      "last_checked_iso": "2026-12-28T04:24:13.879606+00:00"
     }
   }
 }
