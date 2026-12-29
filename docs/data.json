@@ -1,13 +1,13 @@
 {
-  "updated_at_iso": "2026-12-29T01:26:29.256611+00:00",
-  "updated_at_ist": "29 Dec 2026, 06:56 AM IST",
+  "updated_at_iso": "2026-12-29T14:26:27.975820+00:00",
+  "updated_at_ist": "29 Dec 2026, 07:56 PM IST",
   "exams": [
     {
       "id": "bitsat_2027",
       "name": "BITSAT 2027",
       "status": "Open",
       "official_url": "https://admissions.bits-pilani.ac.in/",
-      "apply_url": "https://applyoncampus-admissions.bits-pilani.ac.in/bitsat",
+      "apply_url": "https://bitspilaniedu.com/ISA/OnlineRegistration2027/index",
       "dates_text": "BITSAT-2027 Application form is live. | BITSAT-2027 BITSAT-2027 Application form is live now.",
       "deadline_iso": null,
       "deadline_label": null,
@@ -16,7 +16,7 @@
         {
           "type": "registration_open",
           "label": "BITSAT 2027 registration is OPEN",
-          "url": "https://applyoncampus-admissions.bits-pilani.ac.in/bitsat"
+          "url": "https://bitspilaniedu.com/ISA/OnlineRegistration2027/index"
         },
         {
           "type": "result",
@@ -26,8 +26,8 @@
       ],
       "manual_check": false,
       "manual_reason": null,
-      "last_checked_iso": "2026-12-29T01:26:29.256611+00:00",
-      "last_checked_ist": "29 Dec 2026, 06:56 AM IST",
+      "last_checked_iso": "2026-12-29T14:26:27.975820+00:00",
+      "last_checked_ist": "29 Dec 2026, 07:56 PM IST",
       "consecutive_failures": 0,
       "notes": "Old bitsadmission.com redirects to admissions.bits-pilani.ac.in. Tracks First Degree (B.E., M.Sc., B.Pharm.) BITSAT only."
     },
@@ -44,8 +44,8 @@
       "events": [],
       "manual_check": false,
       "manual_reason": null,
-      "last_checked_iso": "2026-12-29T01:26:29.256611+00:00",
-      "last_checked_ist": "29 Dec 2026, 06:56 AM IST",
+      "last_checked_iso": "2026-12-29T14:26:27.975820+00:00",
+      "last_checked_ist": "29 Dec 2026, 07:56 PM IST",
       "consecutive_failures": 0,
       "notes": "Filters specifically for Session 2 notices and ignores Session 1-only updates."
     },
@@ -62,8 +62,8 @@
       "events": [],
       "manual_check": false,
       "manual_reason": null,
-      "last_checked_iso": "2026-12-29T01:26:29.256611+00:00",
-      "last_checked_ist": "29 Dec 2026, 06:56 AM IST",
+      "last_checked_iso": "2026-12-29T14:26:27.975820+00:00",
+      "last_checked_ist": "29 Dec 2026, 07:56 PM IST",
       "consecutive_failures": 0,
       "notes": "Tracks PCM group only (both attempts); skips PCB-only notices."
     },
@@ -80,8 +80,8 @@
       "events": [],
       "manual_check": false,
       "manual_reason": null,
-      "last_checked_iso": "2026-12-29T01:26:29.256611+00:00",
-      "last_checked_ist": "29 Dec 2026, 06:56 AM IST",
+      "last_checked_iso": "2026-12-29T14:26:27.975820+00:00",
+      "last_checked_ist": "29 Dec 2026, 07:56 PM IST",
       "consecutive_failures": 0,
       "notes": "Also probes admissions.rbunagpur.in (currently 404 until 2027 portal opens). A 404 on the optional portal is treated as not open yet."
     },
@@ -104,8 +104,8 @@
       ],
       "manual_check": false,
       "manual_reason": null,
-      "last_checked_iso": "2026-12-29T01:26:29.256611+00:00",
-      "last_checked_ist": "29 Dec 2026, 06:56 AM IST",
+      "last_checked_iso": "2026-12-29T14:26:27.975820+00:00",
+      "last_checked_ist": "29 Dec 2026, 07:56 PM IST",
       "consecutive_failures": 0,
       "notes": "Reads the structured data-next-intake-details JSON on the official admission page so every new 2027 round triggers one alert."
     }

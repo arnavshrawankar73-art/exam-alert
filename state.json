@@ -2,16 +2,17 @@
   "sent_alerts": [
     "scaler_nset_2027:event:new_round_1327445:422efbb2",
     "bitsat_2027:event:registration_open:95d89680",
-    "bitsat_2027:event:result:b08ee535"
+    "bitsat_2027:event:result:b08ee535",
+    "bitsat_2027:event:registration_open:ab6f278e"
   ],
   "last_heartbeat_iso": "2026-12-27T18:07:29.681072+00:00",
   "exams": {
     "bitsat_2027": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_checked_iso": "2026-12-29T01:26:29.256611+00:00",
+      "last_checked_iso": "2026-12-29T14:26:27.975820+00:00",
       "status": "Open",
-      "apply_url": "https://applyoncampus-admissions.bits-pilani.ac.in/bitsat",
+      "apply_url": "https://bitspilaniedu.com/ISA/OnlineRegistration2027/index",
       "dates_text": "BITSAT-2027 Application form is live. | BITSAT-2027 BITSAT-2027 Application form is live now.",
       "deadline_iso": null,
       "deadline_label": null,
@@ -20,7 +21,7 @@
         {
           "type": "registration_open",
           "label": "BITSAT 2027 registration is OPEN",
-          "url": "https://applyoncampus-admissions.bits-pilani.ac.in/bitsat"
+          "url": "https://bitspilaniedu.com/ISA/OnlineRegistration2027/index"
         },
         {
           "type": "result",
@@ -28,7 +29,7 @@
           "url": "https://admissions.bits-pilani.ac.in/"
         }
       ],
-      "fingerprint": "19c66d1b1eb6f061",
+      "fingerprint": "dadd3e49dd74eba2",
       "prev_fingerprint": "19c66d1b1eb6f061"
     },
     "jee_main_2027_s2": {
@@ -43,7 +44,7 @@
       "events": [],
       "fingerprint": "be926694ed317f66",
       "prev_fingerprint": "be926694ed317f66",
-      "last_checked_iso": "2026-12-29T01:26:29.256611+00:00"
+      "last_checked_iso": "2026-12-29T14:26:27.975820+00:00"
     },
     "mht_cet_2027_pcm": {
       "consecutive_failures": 0,
@@ -57,7 +58,7 @@
       "events": [],
       "fingerprint": "f41b01062b141906",
       "prev_fingerprint": "f41b01062b141906",
-      "last_checked_iso": "2026-12-29T01:26:29.256611+00:00"
+      "last_checked_iso": "2026-12-29T14:26:27.975820+00:00"
     },
     "rubee_2027": {
       "consecutive_failures": 0,
@@ -71,7 +72,7 @@
       "events": [],
       "fingerprint": "6be3cb15e2b93e00",
       "prev_fingerprint": "6be3cb15e2b93e00",
-      "last_checked_iso": "2026-12-29T01:26:29.256611+00:00"
+      "last_checked_iso": "2026-12-29T14:26:27.975820+00:00"
     },
     "scaler_nset_2027": {
       "consecutive_failures": 0,
@@ -91,7 +92,7 @@
       ],
       "fingerprint": "f2d8d7ff662e6276",
       "prev_fingerprint": "f2d8d7ff662e6276",
-      "last_checked_iso": "2026-12-29T01:26:29.256611+00:00"
+      "last_checked_iso": "2026-12-29T14:26:27.975820+00:00"
     }
   }
 }
