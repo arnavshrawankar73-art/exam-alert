@@ -10,7 +10,7 @@
     "bitsat_2027": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_checked_iso": "2026-12-29T23:00:25.953554+00:00",
+      "last_checked_iso": "2026-12-30T04:40:52.984962+00:00",
       "status": "Open",
       "apply_url": "https://bitspilaniedu.com/ISA/OnlineRegistration2027/index",
       "dates_text": "BITSAT-2027 Application form is live. | BITSAT-2027 BITSAT-2027 Application form is live now.",
@@ -44,7 +44,7 @@
       "events": [],
       "fingerprint": "be926694ed317f66",
       "prev_fingerprint": "be926694ed317f66",
-      "last_checked_iso": "2026-12-29T23:00:25.953554+00:00"
+      "last_checked_iso": "2026-12-30T04:40:52.984962+00:00"
     },
     "mht_cet_2027_pcm": {
       "consecutive_failures": 0,
@@ -58,7 +58,7 @@
       "events": [],
       "fingerprint": "f41b01062b141906",
       "prev_fingerprint": "f41b01062b141906",
-      "last_checked_iso": "2026-12-29T23:00:25.953554+00:00"
+      "last_checked_iso": "2026-12-30T04:40:52.984962+00:00"
     },
     "rubee_2027": {
       "consecutive_failures": 0,
@@ -72,7 +72,7 @@
       "events": [],
       "fingerprint": "6be3cb15e2b93e00",
       "prev_fingerprint": "6be3cb15e2b93e00",
-      "last_checked_iso": "2026-12-29T23:00:25.953554+00:00"
+      "last_checked_iso": "2026-12-30T04:40:52.984962+00:00"
     },
     "scaler_nset_2027": {
       "consecutive_failures": 0,
@@ -92,7 +92,7 @@
       ],
       "fingerprint": "f2d8d7ff662e6276",
       "prev_fingerprint": "f2d8d7ff662e6276",
-      "last_checked_iso": "2026-12-29T23:00:25.953554+00:00"
+      "last_checked_iso": "2026-12-30T04:40:52.984962+00:00"
     }
   }
 }
