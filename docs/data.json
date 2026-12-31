@@ -1,6 +1,6 @@
 {
-  "updated_at_iso": "2026-12-31T13:48:16.620020+00:00",
-  "updated_at_ist": "31 Dec 2026, 07:18 PM IST",
+  "updated_at_iso": "2026-12-31T23:03:54.443369+00:00",
+  "updated_at_ist": "01 Jan 2027, 04:33 AM IST",
   "exams": [
     {
       "id": "bitsat_2027",
@@ -26,8 +26,8 @@
       ],
       "manual_check": false,
       "manual_reason": null,
-      "last_checked_iso": "2026-12-31T13:48:16.620020+00:00",
-      "last_checked_ist": "31 Dec 2026, 07:18 PM IST",
+      "last_checked_iso": "2026-12-31T23:03:54.443369+00:00",
+      "last_checked_ist": "01 Jan 2027, 04:33 AM IST",
       "consecutive_failures": 0,
       "notes": "Old bitsadmission.com redirects to admissions.bits-pilani.ac.in. Tracks First Degree (B.E., M.Sc., B.Pharm.) BITSAT only."
     },
@@ -44,8 +44,8 @@
       "events": [],
       "manual_check": false,
       "manual_reason": null,
-      "last_checked_iso": "2026-12-31T13:48:16.620020+00:00",
-      "last_checked_ist": "31 Dec 2026, 07:18 PM IST",
+      "last_checked_iso": "2026-12-31T23:03:54.443369+00:00",
+      "last_checked_ist": "01 Jan 2027, 04:33 AM IST",
       "consecutive_failures": 0,
       "notes": "Filters specifically for Session 2 notices and ignores Session 1-only updates."
     },
@@ -62,8 +62,8 @@
       "events": [],
       "manual_check": false,
       "manual_reason": null,
-      "last_checked_iso": "2026-12-31T13:48:16.620020+00:00",
-      "last_checked_ist": "31 Dec 2026, 07:18 PM IST",
+      "last_checked_iso": "2026-12-31T23:03:54.443369+00:00",
+      "last_checked_ist": "01 Jan 2027, 04:33 AM IST",
       "consecutive_failures": 0,
       "notes": "Tracks PCM group only (both attempts); skips PCB-only notices."
     },
@@ -80,8 +80,8 @@
       "events": [],
       "manual_check": false,
       "manual_reason": null,
-      "last_checked_iso": "2026-12-31T13:48:16.620020+00:00",
-      "last_checked_ist": "31 Dec 2026, 07:18 PM IST",
+      "last_checked_iso": "2026-12-31T23:03:54.443369+00:00",
+      "last_checked_ist": "01 Jan 2027, 04:33 AM IST",
       "consecutive_failures": 0,
       "notes": "Also probes admissions.rbunagpur.in (currently 404 until 2027 portal opens). A 404 on the optional portal is treated as not open yet."
     },
@@ -104,8 +104,8 @@
       ],
       "manual_check": false,
       "manual_reason": null,
-      "last_checked_iso": "2026-12-31T13:48:16.620020+00:00",
-      "last_checked_ist": "31 Dec 2026, 07:18 PM IST",
+      "last_checked_iso": "2026-12-31T23:03:54.443369+00:00",
+      "last_checked_ist": "01 Jan 2027, 04:33 AM IST",
       "consecutive_failures": 0,
       "notes": "Reads the structured data-next-intake-details JSON on the official admission page so every new 2027 round triggers one alert."
     }
