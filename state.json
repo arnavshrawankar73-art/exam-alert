@@ -10,10 +10,10 @@
     "bitsat_2027": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_checked_iso": "2027-01-01T05:00:49.996690+00:00",
+      "last_checked_iso": "2027-01-01T14:23:51.109140+00:00",
       "status": "Open",
-      "apply_url": "https://bitspilaniedu.com/ISA/OnlineRegistration2027/index",
-      "dates_text": "BITSAT-2027 Application form is live. | BITSAT-2027 BITSAT-2027 Application form is live now.",
+      "apply_url": "https://applyoncampus-admissions.bits-pilani.ac.in/bitsat",
+      "dates_text": "BITSAT-2027 | ISA-2027 Application form is live. | BITSAT-2027 Application form is live.",
       "deadline_iso": null,
       "deadline_label": null,
       "fee": "Not announced",
@@ -21,7 +21,7 @@
         {
           "type": "registration_open",
           "label": "BITSAT 2027 registration is OPEN",
-          "url": "https://bitspilaniedu.com/ISA/OnlineRegistration2027/index"
+          "url": "https://applyoncampus-admissions.bits-pilani.ac.in/bitsat"
         },
         {
           "type": "result",
@@ -29,7 +29,7 @@
           "url": "https://admissions.bits-pilani.ac.in/"
         }
       ],
-      "fingerprint": "d2cc194536bedb7a",
+      "fingerprint": "7a53e6921fcf2359",
       "prev_fingerprint": "d2cc194536bedb7a"
     },
     "jee_main_2027_s2": {
@@ -44,21 +44,21 @@
       "events": [],
       "fingerprint": "f48802b7414b3327",
       "prev_fingerprint": "f48802b7414b3327",
-      "last_checked_iso": "2027-01-01T05:00:49.996690+00:00"
+      "last_checked_iso": "2027-01-01T14:23:51.109140+00:00"
     },
     "mht_cet_2027_pcm": {
       "consecutive_failures": 0,
       "last_error": null,
-      "status": "Announced",
+      "status": "Not announced",
       "apply_url": null,
-      "dates_text": "शैक्षणिक वर्ष २०२७-२८ करिता प्रवेश परीक्षांबाबत प्रसिद्धीपत्रक",
+      "dates_text": "Not announced",
       "deadline_iso": null,
       "deadline_label": null,
       "fee": "Not announced",
       "events": [],
-      "fingerprint": "90ad1f769e51d17d",
-      "prev_fingerprint": "f41b01062b141906",
-      "last_checked_iso": "2027-01-01T05:00:49.996690+00:00"
+      "fingerprint": "8b2b540a1bcefce1",
+      "prev_fingerprint": "90ad1f769e51d17d",
+      "last_checked_iso": "2027-01-01T14:23:51.109140+00:00"
     },
     "rubee_2027": {
       "consecutive_failures": 0,
@@ -72,7 +72,7 @@
       "events": [],
       "fingerprint": "6be3cb15e2b93e00",
       "prev_fingerprint": "6be3cb15e2b93e00",
-      "last_checked_iso": "2027-01-01T05:00:49.996690+00:00"
+      "last_checked_iso": "2027-01-01T14:23:51.109140+00:00"
     },
     "scaler_nset_2027": {
       "consecutive_failures": 0,
@@ -91,8 +91,8 @@
         }
       ],
       "fingerprint": "f2af0aa63756d74d",
-      "prev_fingerprint": "f2d8d7ff662e6276",
-      "last_checked_iso": "2027-01-01T05:00:49.996690+00:00"
+      "prev_fingerprint": "f2af0aa63756d74d",
+      "last_checked_iso": "2027-01-01T14:23:51.109140+00:00"
     }
   }
 }
