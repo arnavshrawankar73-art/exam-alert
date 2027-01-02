@@ -11,7 +11,7 @@
     "bitsat_2027": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_checked_iso": "2027-01-01T23:11:25.891626+00:00",
+      "last_checked_iso": "2027-01-02T04:35:27.430541+00:00",
       "status": "Open",
       "apply_url": "https://applyoncampus-admissions.bits-pilani.ac.in/bitsat",
       "dates_text": "BITSAT-2027 | ISA-2027 Application form is live. | BITSAT-2027 Application form is live.",
@@ -45,7 +45,7 @@
       "events": [],
       "fingerprint": "f48802b7414b3327",
       "prev_fingerprint": "f48802b7414b3327",
-      "last_checked_iso": "2027-01-01T23:11:25.891626+00:00"
+      "last_checked_iso": "2027-01-02T04:35:27.430541+00:00"
     },
     "mht_cet_2027_pcm": {
       "consecutive_failures": 0,
@@ -59,7 +59,7 @@
       "events": [],
       "fingerprint": "8b2b540a1bcefce1",
       "prev_fingerprint": "8b2b540a1bcefce1",
-      "last_checked_iso": "2027-01-01T23:11:25.891626+00:00"
+      "last_checked_iso": "2027-01-02T04:35:27.430541+00:00"
     },
     "rubee_2027": {
       "consecutive_failures": 0,
@@ -73,7 +73,7 @@
       "events": [],
       "fingerprint": "6be3cb15e2b93e00",
       "prev_fingerprint": "6be3cb15e2b93e00",
-      "last_checked_iso": "2027-01-01T23:11:25.891626+00:00"
+      "last_checked_iso": "2027-01-02T04:35:27.430541+00:00"
     },
     "scaler_nset_2027": {
       "consecutive_failures": 0,
@@ -93,7 +93,7 @@
       ],
       "fingerprint": "f2af0aa63756d74d",
       "prev_fingerprint": "f2af0aa63756d74d",
-      "last_checked_iso": "2027-01-01T23:11:25.891626+00:00"
+      "last_checked_iso": "2027-01-02T04:35:27.430541+00:00"
     }
   }
 }
